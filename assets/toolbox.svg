@@ -1,64 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="266" viewBox="0 0 1280 266" role="img" aria-labelledby="title desc">
-  <title id="title">Toolbox</title>
-  <desc id="desc">Design: strategy and research, UI/UX and prototyping, design systems, motion and animation. Web: Framer, mobile-optimized builds, SEO basics, domains, email and hosting. Software: C# and .NET 10, WPF and XAML with MVVM, SQLite, xUnit testing. Windows: WMI hardware queries, Win32 and P/Invoke, WinGet and AppX, PowerShell.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Toolbox</title>
+  <desc id="d">Web: HTML and CSS, JavaScript, responsive design, performance and SEO. Design: UI/UX, prototyping, design systems, motion and animation. Software: C# and .NET 10, WPF, XAML and MVVM, WMI, Win32 and WinGet, SQLite and xUnit. Launch: domain setup, business email, hosting, security.</desc>
   <style>
-    .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
-    .mono { font-family: 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
-
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .motion { display: none; } }
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#06080F"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/></linearGradient>
-    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121829"/><stop offset="1" stop-color="#0C111E"/></linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BCCBE6"/></linearGradient>
-    <radialGradient id="glowO"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".26"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowC"><stop offset="0" stop-color="#19E3FF" stop-opacity=".18"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowP"><stop offset="0" stop-color="#9B6BFF" stop-opacity=".18"/><stop offset="1" stop-color="#9B6BFF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#19E3FF"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".045"/></pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
-    <clipPath id="frame"><rect width="1280" height="266" rx="24"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1322"/><stop offset="1" stop-color="#080B14"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="accentD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C7D2E8"/></linearGradient>
+    <radialGradient id="glowA"><stop offset="0" stop-color="#22D3EE" stop-opacity=".16"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowB"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".16"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0 H0 V32" fill="none" stroke="#FFFFFF" stroke-opacity=".025"/></pattern>
+    <clipPath id="frame"><rect width="1280" height="300" rx="20"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1280" height="266" fill="url(#bg)"/>
-    <rect width="1280" height="266" fill="url(#dots)"/>
-    <rect x="0" y="0" width="1280" height="3" fill="url(#edge)" opacity=".9"/>
-    <g class="sans">
-      <rect x="56" y="28" width="280" height="210" rx="18" fill="url(#tile)" stroke="#1F2639"/>
-      <circle cx="82" cy="62" r="5" fill="#9B6BFF"/>
-      <text x="96" y="67" font-size="14" font-weight="700" letter-spacing="2" fill="#B596FF">DESIGN</text>
-      <rect x="80" y="86" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
-      <polygon points="83,112 87,116 83,120 79,116" fill="#9B6BFF"/><text x="98" y="122" font-size="17" fill="#DDE5F2">Strategy &amp; research</text>
-      <polygon points="83,144 87,148 83,152 79,148" fill="#9B6BFF"/><text x="98" y="154" font-size="17" fill="#DDE5F2">UI/UX &amp; prototyping</text>
-      <polygon points="83,176 87,180 83,184 79,180" fill="#9B6BFF"/><text x="98" y="186" font-size="17" fill="#DDE5F2">Design systems</text>
-      <polygon points="83,208 87,212 83,216 79,212" fill="#9B6BFF"/><text x="98" y="218" font-size="17" fill="#DDE5F2">Motion &amp; animation</text>
-      <rect x="352" y="28" width="280" height="210" rx="18" fill="url(#tile)" stroke="#1F2639"/>
-      <circle cx="378" cy="62" r="5" fill="#19E3FF"/>
-      <text x="392" y="67" font-size="14" font-weight="700" letter-spacing="2" fill="#19E3FF">WEB</text>
-      <rect x="376" y="86" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
-      <polygon points="379,112 383,116 379,120 375,116" fill="#19E3FF"/><text x="394" y="122" font-size="17" fill="#DDE5F2">Framer</text>
-      <polygon points="379,144 383,148 379,152 375,148" fill="#19E3FF"/><text x="394" y="154" font-size="17" fill="#DDE5F2">Mobile-optimized builds</text>
-      <polygon points="379,176 383,180 379,184 375,180" fill="#19E3FF"/><text x="394" y="186" font-size="17" fill="#DDE5F2">SEO basics</text>
-      <polygon points="379,208 383,212 379,216 375,212" fill="#19E3FF"/><text x="394" y="218" font-size="17" fill="#DDE5F2">Domains, email &amp; hosting</text>
-      <rect x="648" y="28" width="280" height="210" rx="18" fill="url(#tile)" stroke="#1F2639"/>
-      <circle cx="674" cy="62" r="5" fill="#FF7A1A"/>
-      <text x="688" y="67" font-size="14" font-weight="700" letter-spacing="2" fill="#FF7A1A">SOFTWARE</text>
-      <rect x="672" y="86" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
-      <polygon points="675,112 679,116 675,120 671,116" fill="#FF7A1A"/><text x="690" y="122" font-size="17" fill="#DDE5F2">C# · .NET 10</text>
-      <polygon points="675,144 679,148 675,152 671,148" fill="#FF7A1A"/><text x="690" y="154" font-size="17" fill="#DDE5F2">WPF + XAML · MVVM</text>
-      <polygon points="675,176 679,180 675,184 671,180" fill="#FF7A1A"/><text x="690" y="186" font-size="17" fill="#DDE5F2">SQLite</text>
-      <polygon points="675,208 679,212 675,216 671,212" fill="#FF7A1A"/><text x="690" y="218" font-size="17" fill="#DDE5F2">xUnit testing</text>
-      <rect x="944" y="28" width="280" height="210" rx="18" fill="url(#tile)" stroke="#1F2639"/>
-      <circle cx="970" cy="62" r="5" fill="#2EE59D"/>
-      <text x="984" y="67" font-size="14" font-weight="700" letter-spacing="2" fill="#2EE59D">WINDOWS</text>
-      <rect x="968" y="86" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
-      <polygon points="971,112 975,116 971,120 967,116" fill="#2EE59D"/><text x="986" y="122" font-size="17" fill="#DDE5F2">WMI hardware queries</text>
-      <polygon points="971,144 975,148 971,152 967,148" fill="#2EE59D"/><text x="986" y="154" font-size="17" fill="#DDE5F2">Win32 · P/Invoke</text>
-      <polygon points="971,176 975,180 971,184 967,180" fill="#2EE59D"/><text x="986" y="186" font-size="17" fill="#DDE5F2">WinGet · AppX</text>
-      <polygon points="971,208 975,212 971,216 967,212" fill="#2EE59D"/><text x="986" y="218" font-size="17" fill="#DDE5F2">PowerShell</text>
-    </g>
+    <rect width="1280" height="300" fill="url(#bg)"/>
+    <rect width="1280" height="300" fill="url(#grid)"/>
+    <ellipse cx="1180" cy="0" rx="520" ry="300" fill="url(#glowA)"/>
+    <ellipse cx="80" cy="300" rx="520" ry="280" fill="url(#glowB)"/>
+    <rect width="1280" height="2" fill="url(#accent)"/>
+    <text x="56.0" y="84" font-size="15" font-weight="700" letter-spacing="3" fill="#22D3EE">WEB</text>
+    <text x="56.0" y="134" font-size="20" fill="#B4BFD3">HTML &amp; CSS</text>
+    <text x="56.0" y="174" font-size="20" fill="#B4BFD3">JavaScript</text>
+    <text x="56.0" y="214" font-size="20" fill="#B4BFD3">Responsive design</text>
+    <text x="56.0" y="254" font-size="20" fill="#B4BFD3">Performance &amp; SEO</text>
+    <rect x="320.0" y="56" width="1" height="188" fill="#FFFFFF" fill-opacity=".07"/>
+    <text x="348.0" y="84" font-size="15" font-weight="700" letter-spacing="3" fill="#22D3EE">DESIGN</text>
+    <text x="348.0" y="134" font-size="20" fill="#B4BFD3">UI/UX</text>
+    <text x="348.0" y="174" font-size="20" fill="#B4BFD3">Prototyping</text>
+    <text x="348.0" y="214" font-size="20" fill="#B4BFD3">Design systems</text>
+    <text x="348.0" y="254" font-size="20" fill="#B4BFD3">Motion &amp; animation</text>
+    <rect x="612.0" y="56" width="1" height="188" fill="#FFFFFF" fill-opacity=".07"/>
+    <text x="640.0" y="84" font-size="15" font-weight="700" letter-spacing="3" fill="#22D3EE">SOFTWARE</text>
+    <text x="640.0" y="134" font-size="20" fill="#B4BFD3">C# · .NET 10</text>
+    <text x="640.0" y="174" font-size="20" fill="#B4BFD3">WPF · XAML · MVVM</text>
+    <text x="640.0" y="214" font-size="20" fill="#B4BFD3">WMI · Win32 · WinGet</text>
+    <text x="640.0" y="254" font-size="20" fill="#B4BFD3">SQLite · xUnit</text>
+    <rect x="904.0" y="56" width="1" height="188" fill="#FFFFFF" fill-opacity=".07"/>
+    <text x="932.0" y="84" font-size="15" font-weight="700" letter-spacing="3" fill="#22D3EE">LAUNCH</text>
+    <text x="932.0" y="134" font-size="20" fill="#B4BFD3">Domain setup</text>
+    <text x="932.0" y="174" font-size="20" fill="#B4BFD3">Business email</text>
+    <text x="932.0" y="214" font-size="20" fill="#B4BFD3">Hosting</text>
+    <text x="932.0" y="254" font-size="20" fill="#B4BFD3">Security</text>
   </g>
-  <rect x=".5" y=".5" width="1279" height="265" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <rect x=".5" y=".5" width="1279" height="299" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
 </svg>
