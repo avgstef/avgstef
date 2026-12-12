@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
-  <title id="title">Featured project: avgstef Control Center</title>
+  <title id="title">My project: avgstef Control Center</title>
   <desc id="desc">One clean, safe control center for your Windows PC. Version 1.3.0 for Windows 10 and 11, built with .NET 10 and WPF, MIT license. 105 tweaks in 17 categories, 9 modules in one app, games found from 8 launchers, 309 automated tests, 33.6 thousand lines of C#. Every change goes through preview, back up, confirm, verify, and can be undone.</desc>
   <style>
     .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
@@ -62,7 +62,7 @@
 
     <!-- title block (left) -->
     <g class="up d1">
-      <text x="56" y="76" class="sans" font-size="16" font-weight="700" letter-spacing="4" fill="#FF7A1A">FEATURED PROJECT</text>
+      <text x="56" y="76" class="sans" font-size="16" font-weight="700" letter-spacing="4" fill="#FF7A1A">MY PROJECT · OPEN SOURCE</text>
     </g>
     <g class="up d2">
       <text x="54" y="134" class="sans" font-size="54" font-weight="800" letter-spacing="-.5" fill="#FFFFFF">avgstef Control Center</text>
