@@ -1,134 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
-  <title id="title">Stefan Petrović · avgstef</title>
-  <desc id="desc">Hi there, I'm Stefan Petrović. I build fast, safe tools for Windows, so you stay in control.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+  <title id="title">Stefan Petrović · Founder &amp; CEO, Anstrive Digital Studio</title>
+  <desc id="desc">Stefan Petrović, founder and CEO of Anstrive Digital Studio. I design and build websites for startups and brands, and fast, reliable software for Windows.</desc>
   <style>
     .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
     .mono { font-family: 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
     .up { animation: up .9s cubic-bezier(.2,.7,.2,1) both; }
-    .d1 { animation-delay: .10s; } .d2 { animation-delay: .30s; } .d3 { animation-delay: .50s; }
-    .d4 { animation-delay: .70s; } .d5 { animation-delay: .90s; } .d6 { animation-delay: 1.10s; }
-    @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
-    .spin  { transform-origin: 216px 210px; animation: spin 38s linear infinite; }
-    .spin2 { transform-origin: 216px 210px; animation: spin 66s linear infinite reverse; }
-    .spin3 { transform-origin: 1176px 336px; animation: spin 90s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .28s; } .d3 { animation-delay: .46s; } .d4 { animation-delay: .64s; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .spin  { transform-origin: 216px 195px; animation: spin 40s linear infinite; }
+    .spin2 { transform-origin: 216px 195px; animation: spin 70s linear infinite reverse; }
     .breathe { animation: breathe 5s ease-in-out infinite; }
-    @keyframes breathe { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
-    .drift { animation: drift 14s ease-in-out infinite alternate; }
-    @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(60px, 24px); } }
-    .blink { animation: blink 1.1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
-    .sweep { animation: sweep 7s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .sweep { animation: sweep 8s ease-in-out infinite; }
     @keyframes sweep { 0% { transform: translateX(-420px); } 60%, 100% { transform: translateX(1700px); } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .motion { display: none; } }
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#05070E"/>
-    </linearGradient>
-    <radialGradient id="glowO"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".34"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowC"><stop offset="0" stop-color="#19E3FF" stop-opacity=".22"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glowP"><stop offset="0" stop-color="#9B6BFF" stop-opacity=".16"/><stop offset="1" stop-color="#9B6BFF" stop-opacity="0"/></radialGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/>
-    </linearGradient>
-    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BCCBE6"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
-    </pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
-    <clipPath id="frame"><rect width="1280" height="420" rx="24"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#06080F"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121829"/><stop offset="1" stop-color="#0C111E"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BCCBE6"/></linearGradient>
+    <radialGradient id="glowO"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".26"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC"><stop offset="0" stop-color="#19E3FF" stop-opacity=".18"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowP"><stop offset="0" stop-color="#9B6BFF" stop-opacity=".18"/><stop offset="1" stop-color="#9B6BFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#19E3FF"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".045"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="frame"><rect width="1280" height="390" rx="24"/></clipPath>
   </defs>
-
   <g clip-path="url(#frame)">
-    <!-- background -->
-    <rect width="1280" height="420" fill="url(#bg)"/>
-    <rect width="1280" height="420" fill="url(#dots)"/>
-    <g class="drift"><ellipse cx="200" cy="210" rx="430" ry="330" fill="url(#glowO)"/></g>
-    <ellipse cx="1180" cy="30" rx="480" ry="300" fill="url(#glowC)"/>
-    <ellipse cx="820" cy="430" rx="420" ry="220" fill="url(#glowP)"/>
-
-    <!-- faint big hexagon, bottom right -->
-    <g class="spin3">
-      <polygon points="1176,186 1305.9,261 1305.9,411 1176,486 1046.1,411 1046.1,261" fill="none" stroke="#19E3FF" stroke-opacity=".07" stroke-width="2"/>
-      <polygon points="1176,236 1262.6,286 1262.6,386 1176,436 1089.4,386 1089.4,286" fill="none" stroke="#FF7A1A" stroke-opacity=".06" stroke-width="2" stroke-dasharray="4 10"/>
-    </g>
-
-    <!-- top edge with moving shine -->
+    <rect width="1280" height="390" fill="url(#bg)"/>
+    <rect width="1280" height="390" fill="url(#dots)"/>
+    <ellipse cx="210" cy="200" rx="420" ry="320" fill="url(#glowO)"/>
+    <ellipse cx="1180" cy="20" rx="480" ry="300" fill="url(#glowC)"/>
+    <ellipse cx="820" cy="420" rx="460" ry="220" fill="url(#glowP)"/>
     <rect x="0" y="0" width="1280" height="3" fill="url(#edge)" opacity=".9"/>
-    <g class="sweep"><rect x="0" y="0" width="360" height="3" fill="url(#shine)" opacity=".8"/></g>
-
-    <!-- orbits around the logo -->
-    <circle cx="216" cy="210" r="140" fill="none" stroke="#FF7A1A" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 8"/>
-    <circle cx="216" cy="210" r="162" fill="none" stroke="#19E3FF" stroke-opacity=".13" stroke-width="1"/>
-    <g class="spin">
-      <circle cx="216" cy="70" r="5.5" fill="#19E3FF"/>
-      <circle cx="95" cy="280" r="4.5" fill="#FF7A1A"/>
-    </g>
-    <g class="spin2">
-      <circle cx="376" cy="226" r="3.5" fill="#19E3FF" fill-opacity=".85"/>
-      <circle cx="98" cy="114" r="2.5" fill="#9B6BFF"/>
-    </g>
-
-    <!-- logo tile -->
+    <g class="sweep motion"><rect x="0" y="0" width="360" height="3" fill="url(#shine)" opacity=".8"/></g>
+    <circle cx="216" cy="195" r="138" fill="none" stroke="#FF7A1A" stroke-opacity=".32" stroke-width="1.5" stroke-dasharray="3 8"/>
+    <circle cx="216" cy="195" r="160" fill="none" stroke="#19E3FF" stroke-opacity=".12"/>
+    <g class="spin motion"><circle cx="216" cy="57" r="5" fill="#19E3FF"/><circle cx="96.5" cy="264.0" r="4" fill="#FF7A1A"/></g>
+    <g class="spin2 motion"><circle cx="373.6" cy="167.2" r="3.5" fill="#19E3FF" fill-opacity=".85"/><circle cx="104.0" cy="83.0" r="2.5" fill="#9B6BFF"/></g>
     <g class="up">
-      <rect x="116" y="110" width="200" height="200" rx="46" fill="#0A0C12" stroke="#272C3B" stroke-width="2"/>
-      <path class="breathe" d="M160.6 178 L216 146 L271.4 178 L271.4 242" fill="none" stroke="#FF7A1A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#blur)"/>
-      <path d="M160.6 178 L216 146 L271.4 178 L271.4 242" fill="none" stroke="#FF8A2E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M271.4 242 L216 274" fill="none" stroke="#D9C79A" stroke-width="10" stroke-linecap="round"/>
-      <path d="M216 274 L160.6 242 L160.6 178" fill="none" stroke="#19E3FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="160.6" cy="242" r="6" fill="#FF7A1A"/>
-      <circle cx="216" cy="274" r="6" fill="#FF7A1A"/>
-      <polygon class="breathe" points="216,178 248,210 216,242 184,210" fill="#19E3FF" filter="url(#blur)" opacity=".6"/>
-      <polygon points="216,180 246,210 216,240 186,210" fill="#19E3FF"/>
+      <g transform="translate(116.0 95.0) scale(1.0000)">
+      <rect x="0" y="0" width="200" height="200" rx="46" fill="#0A0C12"/>
+      <rect x="1.5" y="1.5" width="197" height="197" rx="44.5" fill="none" stroke="url(#edge)" stroke-width="3" stroke-opacity=".9"/>
+      <rect class="breathe" x="44" y="146" width="112" height="6" rx="3" fill="url(#edge)" filter="url(#blur)"/>
+      <text x="100" y="128" text-anchor="middle" class="sans" font-size="88" font-weight="800" letter-spacing="-3" fill="url(#name)">SP</text>
+      <rect x="44" y="146" width="112" height="6" rx="3" fill="url(#edge)"/>
+      <polygon points="164,30 172,38 164,46 156,38" fill="#19E3FF"/>
+      </g>
     </g>
-
-    <!-- handle pill -->
     <g class="up d1">
-      <rect x="1100" y="34" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".14"/>
-      <circle cx="1122" cy="52" r="4" fill="#2EE59D"/>
-      <text x="1178" y="57.5" class="mono" font-size="15" fill="#C9D3E6" text-anchor="middle">@avgstef</text>
+      <rect x="1100" y="32" width="140" height="36" rx="18" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".14"/>
+      <circle cx="1122" cy="50" r="4" fill="#2EE59D"/>
+      <text x="1178" y="55.5" class="mono" font-size="15" fill="#C9D3E6" text-anchor="middle">@avgstef</text>
     </g>
-
-    <!-- text -->
-    <g class="up d1">
-      <text x="422" y="132" class="sans" font-size="18" font-weight="700" letter-spacing="5" fill="#FF7A1A">HI THERE, I'M</text>
+    <g class="up d1"><text x="422" y="122" class="sans" font-size="16" font-weight="700" letter-spacing="4" fill="#FF7A1A">FOUNDER &amp; CEO · ANSTRIVE DIGITAL STUDIO</text></g>
+    <g class="up d2"><text x="416" y="198" class="sans" font-size="78" font-weight="800" letter-spacing="-1" fill="url(#name)">Stefan Petrović</text></g>
+    <g class="up d3 sans" font-size="24" fill="#A9B4CC">
+      <text x="420" y="244">I design and build websites for startups and brands,</text>
+      <text x="420" y="276">and fast, reliable software for Windows.</text>
     </g>
-    <g class="up d2">
-      <text x="416" y="210" class="sans" font-size="78" font-weight="800" letter-spacing="-1" fill="url(#name)">Stefan Petrović</text>
-    </g>
-    <g class="up d3">
-      <text x="420" y="258" class="sans" font-size="25" fill="#A9B4CC">I build fast, safe tools for Windows, so you stay in control.</text>
-    </g>
-
-    <!-- chips -->
-    <g class="up d4 sans" font-size="15" font-weight="600">
-      <rect x="420" y="290" width="150" height="38" rx="19" fill="#FF7A1A" fill-opacity=".10" stroke="#FF7A1A" stroke-opacity=".45"/>
-      <circle cx="440" cy="309" r="4" fill="#FF7A1A"/>
-      <text x="502" y="314" text-anchor="middle" fill="#F2F5FA">C# · .NET 10</text>
-
-      <rect x="582" y="290" width="140" height="38" rx="19" fill="#19E3FF" fill-opacity=".08" stroke="#19E3FF" stroke-opacity=".45"/>
-      <circle cx="602" cy="309" r="4" fill="#19E3FF"/>
-      <text x="659" y="314" text-anchor="middle" fill="#F2F5FA">WPF · XAML</text>
-
-      <rect x="734" y="290" width="196" height="38" rx="19" fill="#9B6BFF" fill-opacity=".10" stroke="#9B6BFF" stroke-opacity=".5"/>
-      <circle cx="754" cy="309" r="4" fill="#9B6BFF"/>
-      <text x="839" y="314" text-anchor="middle" fill="#F2F5FA">Windows internals</text>
-
-      <rect x="942" y="290" width="248" height="38" rx="19" fill="#2EE59D" fill-opacity=".08" stroke="#2EE59D" stroke-opacity=".45"/>
-      <circle cx="962" cy="309" r="4" fill="#2EE59D"/>
-      <text x="1073" y="314" text-anchor="middle" fill="#F2F5FA">PC gaming &amp; performance</text>
-    </g>
-
-    <!-- terminal line -->
-    <g class="up d5">
-      <text x="420" y="374" class="mono" font-size="15" fill="#5E6A84">~/avgstef <tspan fill="#2EE59D">$</tspan> <tspan fill="#C9D3E6">shipping control-center v1.3.0</tspan><tspan class="blink" fill="#19E3FF"> _</tspan></text>
+    <g class="up d4 sans">
+      <rect x="420" y="304" width="256" height="38" rx="19.0" fill="#19E3FF" fill-opacity=".09" stroke="#19E3FF" stroke-opacity=".45"/><circle cx="440" cy="323.0" r="4" fill="#19E3FF"/><text x="555.0" y="328.1" text-anchor="middle" font-size="15" font-weight="600" fill="#F2F5FA">Web design &amp; development</text>
+      <rect x="688" y="304" width="238" height="38" rx="19.0" fill="#9B6BFF" fill-opacity=".09" stroke="#9B6BFF" stroke-opacity=".45"/><circle cx="708" cy="323.0" r="4" fill="#9B6BFF"/><text x="814.0" y="328.1" text-anchor="middle" font-size="15" font-weight="600" fill="#F2F5FA">UI/UX &amp; design systems</text>
+      <rect x="938" y="304" width="214" height="38" rx="19.0" fill="#FF7A1A" fill-opacity=".09" stroke="#FF7A1A" stroke-opacity=".45"/><circle cx="958" cy="323.0" r="4" fill="#FF7A1A"/><text x="1052.0" y="328.1" text-anchor="middle" font-size="15" font-weight="600" fill="#F2F5FA">C# · .NET · Windows</text>
     </g>
   </g>
-  <rect x=".5" y=".5" width="1279" height="419" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <rect x=".5" y=".5" width="1279" height="389" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
 </svg>

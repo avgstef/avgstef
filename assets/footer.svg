@@ -1,32 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-labelledby="title">
-  <title id="title">Thanks for stopping by. Stay in control.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img" aria-labelledby="title desc">
+  <title id="title">Have a project in mind? Let's talk.</title>
+  <desc id="desc">Have a project in mind? Let's talk. team@anstrive.com, anstrive.com</desc>
   <style>
+    .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
     .w1 { animation: slide 14s linear infinite; }
     .w2 { animation: slide 22s linear infinite reverse; }
     @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-640px); } }
     .breathe { animation: breathe 5s ease-in-out infinite; }
-    @keyframes breathe { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    @keyframes breathe { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .motion { display: none; } }
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#06080F"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121829"/><stop offset="1" stop-color="#0C111E"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BCCBE6"/></linearGradient>
+    <radialGradient id="glowO"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".26"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC"><stop offset="0" stop-color="#19E3FF" stop-opacity=".18"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowP"><stop offset="0" stop-color="#9B6BFF" stop-opacity=".18"/><stop offset="1" stop-color="#9B6BFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#19E3FF"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".045"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="frame"><rect width="1280" height="180" rx="24"/></clipPath>
     <linearGradient id="wa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".30"/><stop offset=".5" stop-color="#9B6BFF" stop-opacity=".22"/><stop offset="1" stop-color="#19E3FF" stop-opacity=".30"/></linearGradient>
     <linearGradient id="wb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#19E3FF" stop-opacity=".16"/><stop offset="1" stop-color="#FF7A1A" stop-opacity=".16"/></linearGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
-    <clipPath id="frame"><rect width="1280" height="170" rx="24"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1280" height="170" fill="url(#bg)"/>
-    <g class="w2"><path d="M0,133.6 L16,133.9 L32,134.0 L48,133.8 L64,133.2 L80,132.4 L96,131.4 L112,130.1 L128,128.6 L144,127.0 L160,125.2 L176,123.4 L192,121.5 L208,119.6 L224,117.8 L240,116.1 L256,114.5 L272,113.2 L288,112.0 L304,111.1 L320,110.4 L336,110.1 L352,110.0 L368,110.2 L384,110.8 L400,111.6 L416,112.6 L432,113.9 L448,115.4 L464,117.0 L480,118.8 L496,120.6 L512,122.5 L528,124.4 L544,126.2 L560,127.9 L576,129.5 L592,130.8 L608,132.0 L624,132.9 L640,133.6 L656,133.9 L672,134.0 L688,133.8 L704,133.2 L720,132.4 L736,131.4 L752,130.1 L768,128.6 L784,127.0 L800,125.2 L816,123.4 L832,121.5 L848,119.6 L864,117.8 L880,116.1 L896,114.5 L912,113.2 L928,112.0 L944,111.1 L960,110.4 L976,110.1 L992,110.0 L1008,110.2 L1024,110.8 L1040,111.6 L1056,112.6 L1072,113.9 L1088,115.4 L1104,117.0 L1120,118.8 L1136,120.6 L1152,122.5 L1168,124.4 L1184,126.2 L1200,127.9 L1216,129.5 L1232,130.8 L1248,132.0 L1264,132.9 L1280,133.6 L1296,133.9 L1312,134.0 L1328,133.8 L1344,133.2 L1360,132.4 L1376,131.4 L1392,130.1 L1408,128.6 L1424,127.0 L1440,125.2 L1456,123.4 L1472,121.5 L1488,119.6 L1504,117.8 L1520,116.1 L1536,114.5 L1552,113.2 L1568,112.0 L1584,111.1 L1600,110.4 L1616,110.1 L1632,110.0 L1648,110.2 L1664,110.8 L1680,111.6 L1696,112.6 L1712,113.9 L1728,115.4 L1744,117.0 L1760,118.8 L1776,120.6 L1792,122.5 L1808,124.4 L1824,126.2 L1840,127.9 L1856,129.5 L1872,130.8 L1888,132.0 L1904,132.9 L1920,133.6 L1920,170 L0,170 Z" fill="url(#wb)"/></g>
-    <g class="w1"><path d="M0,134.0 L16,135.6 L32,137.1 L48,138.5 L64,139.9 L80,141.1 L96,142.1 L112,142.9 L128,143.5 L144,143.9 L160,144.0 L176,143.9 L192,143.5 L208,142.9 L224,142.1 L240,141.1 L256,139.9 L272,138.5 L288,137.1 L304,135.6 L320,134.0 L336,132.4 L352,130.9 L368,129.5 L384,128.1 L400,126.9 L416,125.9 L432,125.1 L448,124.5 L464,124.1 L480,124.0 L496,124.1 L512,124.5 L528,125.1 L544,125.9 L560,126.9 L576,128.1 L592,129.5 L608,130.9 L624,132.4 L640,134.0 L656,135.6 L672,137.1 L688,138.5 L704,139.9 L720,141.1 L736,142.1 L752,142.9 L768,143.5 L784,143.9 L800,144.0 L816,143.9 L832,143.5 L848,142.9 L864,142.1 L880,141.1 L896,139.9 L912,138.5 L928,137.1 L944,135.6 L960,134.0 L976,132.4 L992,130.9 L1008,129.5 L1024,128.1 L1040,126.9 L1056,125.9 L1072,125.1 L1088,124.5 L1104,124.1 L1120,124.0 L1136,124.1 L1152,124.5 L1168,125.1 L1184,125.9 L1200,126.9 L1216,128.1 L1232,129.5 L1248,130.9 L1264,132.4 L1280,134.0 L1296,135.6 L1312,137.1 L1328,138.5 L1344,139.9 L1360,141.1 L1376,142.1 L1392,142.9 L1408,143.5 L1424,143.9 L1440,144.0 L1456,143.9 L1472,143.5 L1488,142.9 L1504,142.1 L1520,141.1 L1536,139.9 L1552,138.5 L1568,137.1 L1584,135.6 L1600,134.0 L1616,132.4 L1632,130.9 L1648,129.5 L1664,128.1 L1680,126.9 L1696,125.9 L1712,125.1 L1728,124.5 L1744,124.1 L1760,124.0 L1776,124.1 L1792,124.5 L1808,125.1 L1824,125.9 L1840,126.9 L1856,128.1 L1872,129.5 L1888,130.9 L1904,132.4 L1920,134.0 L1920,170 L0,170 Z" fill="url(#wa)"/></g>
-    <g transform="translate(624 30)">
-      <path class="breathe" d="M2.1 12 L16 4 L29.9 12 L29.9 28" fill="none" stroke="#FF7A1A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#blur)"/>
-      <path d="M2.1 12 L16 4 L29.9 12 L29.9 28" fill="none" stroke="#FF8A2E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M29.9 28 L16 36" fill="none" stroke="#D9C79A" stroke-width="3.2" stroke-linecap="round"/>
-      <path d="M16 36 L2.1 28 L2.1 12" fill="none" stroke="#19E3FF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <polygon points="16,13 23,20 16,27 9,20" fill="#19E3FF"/>
-    </g>
-    <text x="640" y="100" font-family="'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#F2F5FA" text-anchor="middle">Thanks for stopping by. Stay in control.</text>
+    <rect width="1280" height="180" fill="url(#bg)"/>
+    <rect width="1280" height="180" fill="url(#dots)"/>
+    <g class="w2"><path d="M0,159.6 L16,159.9 L32,160.0 L48,159.8 L64,159.4 L80,158.7 L96,157.8 L112,156.8 L128,155.5 L144,154.1 L160,152.7 L176,151.1 L192,149.6 L208,148.0 L224,146.5 L240,145.1 L256,143.8 L272,142.6 L288,141.7 L304,140.9 L320,140.4 L336,140.1 L352,140.0 L368,140.2 L384,140.6 L400,141.3 L416,142.2 L432,143.2 L448,144.5 L464,145.9 L480,147.3 L496,148.9 L512,150.4 L528,152.0 L544,153.5 L560,154.9 L576,156.2 L592,157.4 L608,158.3 L624,159.1 L640,159.6 L656,159.9 L672,160.0 L688,159.8 L704,159.4 L720,158.7 L736,157.8 L752,156.8 L768,155.5 L784,154.1 L800,152.7 L816,151.1 L832,149.6 L848,148.0 L864,146.5 L880,145.1 L896,143.8 L912,142.6 L928,141.7 L944,140.9 L960,140.4 L976,140.1 L992,140.0 L1008,140.2 L1024,140.6 L1040,141.3 L1056,142.2 L1072,143.2 L1088,144.5 L1104,145.9 L1120,147.3 L1136,148.9 L1152,150.4 L1168,152.0 L1184,153.5 L1200,154.9 L1216,156.2 L1232,157.4 L1248,158.3 L1264,159.1 L1280,159.6 L1296,159.9 L1312,160.0 L1328,159.8 L1344,159.4 L1360,158.7 L1376,157.8 L1392,156.8 L1408,155.5 L1424,154.1 L1440,152.7 L1456,151.1 L1472,149.6 L1488,148.0 L1504,146.5 L1520,145.1 L1536,143.8 L1552,142.6 L1568,141.7 L1584,140.9 L1600,140.4 L1616,140.1 L1632,140.0 L1648,140.2 L1664,140.6 L1680,141.3 L1696,142.2 L1712,143.2 L1728,144.5 L1744,145.9 L1760,147.3 L1776,148.9 L1792,150.4 L1808,152.0 L1824,153.5 L1840,154.9 L1856,156.2 L1872,157.4 L1888,158.3 L1904,159.1 L1920,159.6 L1920,180 L0,180 Z" fill="url(#wb)"/></g>
+    <g class="w1"><path d="M0,160.0 L16,161.3 L32,162.5 L48,163.6 L64,164.7 L80,165.7 L96,166.5 L112,167.1 L128,167.6 L144,167.9 L160,168.0 L176,167.9 L192,167.6 L208,167.1 L224,166.5 L240,165.7 L256,164.7 L272,163.6 L288,162.5 L304,161.3 L320,160.0 L336,158.7 L352,157.5 L368,156.4 L384,155.3 L400,154.3 L416,153.5 L432,152.9 L448,152.4 L464,152.1 L480,152.0 L496,152.1 L512,152.4 L528,152.9 L544,153.5 L560,154.3 L576,155.3 L592,156.4 L608,157.5 L624,158.7 L640,160.0 L656,161.3 L672,162.5 L688,163.6 L704,164.7 L720,165.7 L736,166.5 L752,167.1 L768,167.6 L784,167.9 L800,168.0 L816,167.9 L832,167.6 L848,167.1 L864,166.5 L880,165.7 L896,164.7 L912,163.6 L928,162.5 L944,161.3 L960,160.0 L976,158.7 L992,157.5 L1008,156.4 L1024,155.3 L1040,154.3 L1056,153.5 L1072,152.9 L1088,152.4 L1104,152.1 L1120,152.0 L1136,152.1 L1152,152.4 L1168,152.9 L1184,153.5 L1200,154.3 L1216,155.3 L1232,156.4 L1248,157.5 L1264,158.7 L1280,160.0 L1296,161.3 L1312,162.5 L1328,163.6 L1344,164.7 L1360,165.7 L1376,166.5 L1392,167.1 L1408,167.6 L1424,167.9 L1440,168.0 L1456,167.9 L1472,167.6 L1488,167.1 L1504,166.5 L1520,165.7 L1536,164.7 L1552,163.6 L1568,162.5 L1584,161.3 L1600,160.0 L1616,158.7 L1632,157.5 L1648,156.4 L1664,155.3 L1680,154.3 L1696,153.5 L1712,152.9 L1728,152.4 L1744,152.1 L1760,152.0 L1776,152.1 L1792,152.4 L1808,152.9 L1824,153.5 L1840,154.3 L1856,155.3 L1872,156.4 L1888,157.5 L1904,158.7 L1920,160.0 L1920,180 L0,180 Z" fill="url(#wa)"/></g>
+    <g transform="translate(618.0 22.0) scale(0.2200)">
+      <rect x="0" y="0" width="200" height="200" rx="46" fill="#0A0C12"/>
+      <rect x="1.5" y="1.5" width="197" height="197" rx="44.5" fill="none" stroke="url(#edge)" stroke-width="3" stroke-opacity=".9"/>
+      <text x="100" y="128" text-anchor="middle" class="sans" font-size="88" font-weight="800" letter-spacing="-3" fill="url(#name)">SP</text>
+      <rect x="44" y="146" width="112" height="6" rx="3" fill="url(#edge)"/>
+      <polygon points="164,30 172,38 164,46 156,38" fill="#19E3FF"/>
+      </g>
+    <text x="640" y="104" class="sans" font-size="28" font-weight="700" fill="#F2F5FA" text-anchor="middle">Have a project in mind? Let’s talk.</text>
+    <text x="640" y="136" class="mono" font-size="18" fill="#C9D3E6" text-anchor="middle">team@anstrive.com  ·  anstrive.com</text>
   </g>
-  <rect x=".5" y=".5" width="1279" height="169" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <rect x=".5" y=".5" width="1279" height="179" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
 </svg>
