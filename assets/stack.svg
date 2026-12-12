@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="266" viewBox="0 0 1280 266" role="img" aria-labelledby="title desc">
+  <title id="title">Toolbox</title>
+  <desc id="desc">Languages: C#, XAML, PowerShell, SQL. Desktop: .NET 10 LTS, WPF with MVVM, CommunityToolkit.Mvvm, Microsoft.Extensions dependency injection. Windows: WMI hardware queries, Win32 and P/Invoke, Registry and COM, WinGet and AppX. Quality and shipping: SQLite, xUnit, Inno Setup installer, single-file publish.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#06080F"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/>
+    </linearGradient>
+    <linearGradient id="col" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121829"/><stop offset="1" stop-color="#0C111E"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".045"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="266" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)" class="sans">
+    <rect width="1280" height="266" fill="url(#bg)"/>
+    <rect width="1280" height="266" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1280" height="3" fill="url(#edge)" opacity=".9"/>
+    <g transform="translate(0 -64)">
+
+
+    <!-- column 1 -->
+    <g class="up d1">
+      <rect x="56" y="92" width="280" height="210" rx="18" fill="url(#col)" stroke="#1F2639"/>
+      <circle cx="82" cy="126" r="5" fill="#FF7A1A"/>
+      <text x="96" y="131" font-size="14" font-weight="700" letter-spacing="2" fill="#FF7A1A">LANGUAGES</text>
+      <rect x="80" y="150" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
+      <g font-size="17" fill="#DDE5F2">
+        <polygon points="83,176 87,180 83,184 79,180" fill="#FF7A1A"/><text x="98" y="186">C#</text>
+        <polygon points="83,208 87,212 83,216 79,212" fill="#FF7A1A"/><text x="98" y="218">XAML</text>
+        <polygon points="83,240 87,244 83,248 79,244" fill="#FF7A1A"/><text x="98" y="250">PowerShell</text>
+        <polygon points="83,272 87,276 83,280 79,276" fill="#FF7A1A"/><text x="98" y="282">SQL</text>
+      </g>
+    </g>
+
+    <!-- column 2 -->
+    <g class="up d2">
+      <rect x="352" y="92" width="280" height="210" rx="18" fill="url(#col)" stroke="#1F2639"/>
+      <circle cx="378" cy="126" r="5" fill="#19E3FF"/>
+      <text x="392" y="131" font-size="14" font-weight="700" letter-spacing="2" fill="#19E3FF">DESKTOP</text>
+      <rect x="376" y="150" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
+      <g font-size="17" fill="#DDE5F2">
+        <polygon points="379,176 383,180 379,184 375,180" fill="#19E3FF"/><text x="394" y="186">.NET 10 LTS</text>
+        <polygon points="379,208 383,212 379,216 375,212" fill="#19E3FF"/><text x="394" y="218">WPF + MVVM</text>
+        <polygon points="379,240 383,244 379,248 375,244" fill="#19E3FF"/><text x="394" y="250">CommunityToolkit.Mvvm</text>
+        <polygon points="379,272 383,276 379,280 375,276" fill="#19E3FF"/><text x="394" y="282">Microsoft.Extensions DI</text>
+      </g>
+    </g>
+
+    <!-- column 3 -->
+    <g class="up d3">
+      <rect x="648" y="92" width="280" height="210" rx="18" fill="url(#col)" stroke="#1F2639"/>
+      <circle cx="674" cy="126" r="5" fill="#B596FF"/>
+      <text x="688" y="131" font-size="14" font-weight="700" letter-spacing="2" fill="#B596FF">WINDOWS</text>
+      <rect x="672" y="150" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
+      <g font-size="17" fill="#DDE5F2">
+        <polygon points="675,176 679,180 675,184 671,180" fill="#B596FF"/><text x="690" y="186">WMI hardware queries</text>
+        <polygon points="675,208 679,212 675,216 671,212" fill="#B596FF"/><text x="690" y="218">Win32 · P/Invoke</text>
+        <polygon points="675,240 679,244 675,248 671,244" fill="#B596FF"/><text x="690" y="250">Registry · COM</text>
+        <polygon points="675,272 679,276 675,280 671,276" fill="#B596FF"/><text x="690" y="282">WinGet · AppX</text>
+      </g>
+    </g>
+
+    <!-- column 4 -->
+    <g class="up d4">
+      <rect x="944" y="92" width="280" height="210" rx="18" fill="url(#col)" stroke="#1F2639"/>
+      <circle cx="970" cy="126" r="5" fill="#2EE59D"/>
+      <text x="984" y="131" font-size="14" font-weight="700" letter-spacing="2" fill="#2EE59D">QUALITY &amp; SHIPPING</text>
+      <rect x="968" y="150" width="232" height="1" fill="#FFFFFF" fill-opacity=".07"/>
+      <g font-size="17" fill="#DDE5F2">
+        <polygon points="971,176 975,180 971,184 967,180" fill="#2EE59D"/><text x="986" y="186">SQLite</text>
+        <polygon points="971,208 975,212 971,216 967,212" fill="#2EE59D"/><text x="986" y="218">xUnit</text>
+        <polygon points="971,240 975,244 971,248 967,244" fill="#2EE59D"/><text x="986" y="250">Inno Setup installer</text>
+        <polygon points="971,272 975,276 971,280 967,276" fill="#2EE59D"/><text x="986" y="282">Single-file publish</text>
+      </g>
+    </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="265" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+</svg>

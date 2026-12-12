@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+  <title id="title">Featured project: avgstef Control Center</title>
+  <desc id="desc">One clean, safe control center for your Windows PC. Version 1.3.0 for Windows 10 and 11, built with .NET 10 and WPF, MIT license. 105 tweaks in 17 categories, 9 modules in one app, games found from 8 launchers, 309 automated tests, 33.6 thousand lines of C#. Every change goes through preview, back up, confirm, verify, and can be undone.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI Variable Display', 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .spin  { transform-origin: 1060px 156px; animation: spin 34s linear infinite; }
+    .spin2 { transform-origin: 1060px 156px; animation: spin 58s linear infinite reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .travel { animation: travel 6s linear infinite; }
+    @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: 1; } 78% { transform: translateX(934.4px); opacity: 1; } 88%, 100% { transform: translateX(934.4px); opacity: 0; } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 6s ease-out infinite; opacity: 0; }
+    .p1 { animation-delay: 0s; } .p2 { animation-delay: 1.17s; } .p3 { animation-delay: 2.34s; } .p4 { animation-delay: 3.51s; } .p5 { animation-delay: 4.68s; }
+    @keyframes ping { 0% { transform: scale(1); opacity: .9; } 14% { transform: scale(1.7); opacity: 0; } 100% { opacity: 0; } }
+    .breathe { animation: breathe 5s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .ping, .travel { display: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1120"/><stop offset="1" stop-color="#06080F"/>
+    </linearGradient>
+    <radialGradient id="glowO"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".22"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC"><stop offset="0" stop-color="#19E3FF" stop-opacity=".16"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A"/><stop offset=".5" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A"/><stop offset=".33" stop-color="#D9C79A"/><stop offset=".66" stop-color="#9B6BFF"/><stop offset="1" stop-color="#19E3FF"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121829"/><stop offset="1" stop-color="#0C111E"/>
+    </linearGradient>
+    <radialGradient id="spark"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#19E3FF"/><stop offset="1" stop-color="#19E3FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".045"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="frame"><rect width="1280" height="620" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="620" fill="url(#bg)"/>
+    <rect width="1280" height="620" fill="url(#dots)"/>
+    <ellipse cx="1060" cy="150" rx="380" ry="260" fill="url(#glowO)"/>
+    <ellipse cx="120" cy="600" rx="420" ry="240" fill="url(#glowC)"/>
+    <rect x="0" y="0" width="1280" height="3" fill="url(#edge)" opacity=".9"/>
+
+    <!-- logo with orbits (right) -->
+    <circle cx="1060" cy="156" r="112" fill="none" stroke="#FF7A1A" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 8"/>
+    <circle cx="1060" cy="156" r="132" fill="none" stroke="#19E3FF" stroke-opacity=".13"/>
+    <g class="spin"><circle cx="1060" cy="44" r="5" fill="#19E3FF"/><circle cx="963" cy="212" r="4" fill="#FF7A1A"/></g>
+    <g class="spin2"><circle cx="1190" cy="176" r="3.5" fill="#19E3FF" fill-opacity=".85"/><circle cx="968" cy="66" r="2.5" fill="#9B6BFF"/></g>
+    <g class="up">
+      <rect x="980" y="76" width="160" height="160" rx="37" fill="#0A0C12" stroke="#272C3B" stroke-width="2"/>
+      <path class="breathe" d="M1015.7 130.4 L1060 104.8 L1104.3 130.4 L1104.3 181.6" fill="none" stroke="#FF7A1A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#blur)"/>
+      <path d="M1015.7 130.4 L1060 104.8 L1104.3 130.4 L1104.3 181.6" fill="none" stroke="#FF8A2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1104.3 181.6 L1060 207.2" fill="none" stroke="#D9C79A" stroke-width="8" stroke-linecap="round"/>
+      <path d="M1060 207.2 L1015.7 181.6 L1015.7 130.4" fill="none" stroke="#19E3FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1015.7" cy="181.6" r="5" fill="#FF7A1A"/><circle cx="1060" cy="207.2" r="5" fill="#FF7A1A"/>
+      <polygon points="1060,132 1084,156 1060,180 1036,156" fill="#19E3FF"/>
+    </g>
+
+    <!-- title block (left) -->
+    <g class="up d1">
+      <text x="56" y="76" class="sans" font-size="16" font-weight="700" letter-spacing="4" fill="#FF7A1A">FEATURED PROJECT</text>
+    </g>
+    <g class="up d2">
+      <text x="54" y="134" class="sans" font-size="54" font-weight="800" letter-spacing="-.5" fill="#FFFFFF">avgstef Control Center</text>
+    </g>
+    <g class="up d3">
+      <text x="56" y="176" class="sans" font-size="22" fill="#A9B4CC">One clean, safe control center for your Windows PC.</text>
+    </g>
+    <g class="up d4 sans" font-size="14" font-weight="600">
+      <rect x="56" y="200" width="92" height="32" rx="16" fill="#2EE59D" fill-opacity=".12" stroke="#2EE59D" stroke-opacity=".5"/>
+      <text x="102" y="221" text-anchor="middle" fill="#2EE59D">v1.3.0</text>
+      <rect x="158" y="200" width="168" height="32" rx="16" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".16"/>
+      <text x="242" y="221" text-anchor="middle" fill="#C9D3E6">Windows 10 &amp; 11</text>
+      <rect x="336" y="200" width="182" height="32" rx="16" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".16"/>
+      <text x="427" y="221" text-anchor="middle" fill="#C9D3E6">.NET 10 LTS · WPF</text>
+      <rect x="528" y="200" width="124" height="32" rx="16" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".16"/>
+      <text x="590" y="221" text-anchor="middle" fill="#C9D3E6">MIT license</text>
+    </g>
+
+    <!-- stat tiles -->
+    <g class="sans">
+      <g class="up d3">
+        <rect x="56" y="276" width="220" height="132" rx="18" fill="url(#tile)" stroke="#1F2639"/>
+        <rect x="76" y="276" width="56" height="3" rx="1.5" fill="#FF7A1A"/>
+        <text x="78" y="342" font-size="48" font-weight="800" fill="#FF7A1A">105</text>
+        <text x="80" y="374" font-size="16" fill="#C9D3E6">tweaks in</text>
+        <text x="80" y="394" font-size="16" fill="#8A96B0">17 categories</text>
+      </g>
+      <g class="up d4">
+        <rect x="293" y="276" width="220" height="132" rx="18" fill="url(#tile)" stroke="#1F2639"/>
+        <rect x="313" y="276" width="56" height="3" rx="1.5" fill="#19E3FF"/>
+        <text x="315" y="342" font-size="48" font-weight="800" fill="#19E3FF">9</text>
+        <text x="317" y="374" font-size="16" fill="#C9D3E6">modules in</text>
+        <text x="317" y="394" font-size="16" fill="#8A96B0">one app</text>
+      </g>
+      <g class="up d5">
+        <rect x="530" y="276" width="220" height="132" rx="18" fill="url(#tile)" stroke="#1F2639"/>
+        <rect x="550" y="276" width="56" height="3" rx="1.5" fill="#9B6BFF"/>
+        <text x="552" y="342" font-size="48" font-weight="800" fill="#B596FF">8</text>
+        <text x="554" y="374" font-size="16" fill="#C9D3E6">game launchers</text>
+        <text x="554" y="394" font-size="16" fill="#8A96B0">read automatically</text>
+      </g>
+      <g class="up d6">
+        <rect x="767" y="276" width="220" height="132" rx="18" fill="url(#tile)" stroke="#1F2639"/>
+        <rect x="787" y="276" width="56" height="3" rx="1.5" fill="#2EE59D"/>
+        <text x="789" y="342" font-size="48" font-weight="800" fill="#2EE59D">309</text>
+        <text x="791" y="374" font-size="16" fill="#C9D3E6">automated tests</text>
+        <text x="791" y="394" font-size="16" fill="#8A96B0">unit + integration</text>
+      </g>
+      <g class="up d7">
+        <rect x="1004" y="276" width="220" height="132" rx="18" fill="url(#tile)" stroke="#1F2639"/>
+        <rect x="1024" y="276" width="56" height="3" rx="1.5" fill="#D9C79A"/>
+        <text x="1026" y="342" font-size="48" font-weight="800" fill="#E8DAB2">33.6k</text>
+        <text x="1028" y="374" font-size="16" fill="#C9D3E6">lines of C#</text>
+        <text x="1028" y="394" font-size="16" fill="#8A96B0">+ 5.9k lines of XAML</text>
+      </g>
+    </g>
+
+    <!-- safety pipeline -->
+    <g class="up d5">
+      <text x="56" y="462" class="sans" font-size="14" font-weight="700" letter-spacing="3.5" fill="#5E6A84">EVERY CHANGE GOES THROUGH</text>
+      <rect x="172.8" y="502" width="934.4" height="3" rx="1.5" fill="url(#flow)" opacity=".55"/>
+    </g>
+    <g class="travel"><circle cx="172.8" cy="503.5" r="10" fill="url(#spark)"/></g>
+
+    <g class="sans" text-anchor="middle">
+      <g class="up d3">
+        <circle class="ping p1" cx="172.8" cy="503.5" r="22" fill="none" stroke="#FF7A1A" stroke-width="2"/>
+        <circle cx="172.8" cy="503.5" r="22" fill="#0F1424" stroke="#FF7A1A" stroke-width="2"/>
+        <text x="172.8" y="509.5" font-size="16" font-weight="800" fill="#FF7A1A">1</text>
+        <text x="172.8" y="556" font-size="18" font-weight="700" fill="#F2F5FA">Preview</text>
+        <text x="172.8" y="580" font-size="15" fill="#8A96B0">see exactly what changes</text>
+      </g>
+      <g class="up d4">
+        <circle class="ping p2" cx="406.4" cy="503.5" r="22" fill="none" stroke="#E2B47A" stroke-width="2"/>
+        <circle cx="406.4" cy="503.5" r="22" fill="#0F1424" stroke="#E2B47A" stroke-width="2"/>
+        <text x="406.4" y="509.5" font-size="16" font-weight="800" fill="#E2B47A">2</text>
+        <text x="406.4" y="556" font-size="18" font-weight="700" fill="#F2F5FA">Back up</text>
+        <text x="406.4" y="580" font-size="15" fill="#8A96B0">the original is saved first</text>
+      </g>
+      <g class="up d5">
+        <circle class="ping p3" cx="640" cy="503.5" r="22" fill="none" stroke="#B596FF" stroke-width="2"/>
+        <circle cx="640" cy="503.5" r="22" fill="#0F1424" stroke="#B596FF" stroke-width="2"/>
+        <text x="640" y="509.5" font-size="16" font-weight="800" fill="#B596FF">3</text>
+        <text x="640" y="556" font-size="18" font-weight="700" fill="#F2F5FA">Confirm</text>
+        <text x="640" y="580" font-size="15" fill="#8A96B0">nothing runs without you</text>
+      </g>
+      <g class="up d6">
+        <circle class="ping p4" cx="873.6" cy="503.5" r="22" fill="none" stroke="#6FB8FF" stroke-width="2"/>
+        <circle cx="873.6" cy="503.5" r="22" fill="#0F1424" stroke="#6FB8FF" stroke-width="2"/>
+        <text x="873.6" y="509.5" font-size="16" font-weight="800" fill="#6FB8FF">4</text>
+        <text x="873.6" y="556" font-size="18" font-weight="700" fill="#F2F5FA">Verify</text>
+        <text x="873.6" y="580" font-size="15" fill="#8A96B0">read back, rolled back if not</text>
+      </g>
+      <g class="up d7">
+        <circle class="ping p5" cx="1107.2" cy="503.5" r="22" fill="none" stroke="#19E3FF" stroke-width="2"/>
+        <circle cx="1107.2" cy="503.5" r="22" fill="#0F1424" stroke="#19E3FF" stroke-width="2"/>
+        <text x="1107.2" y="509.5" font-size="16" font-weight="800" fill="#19E3FF">5</text>
+        <text x="1107.2" y="556" font-size="18" font-weight="700" fill="#F2F5FA">Undo</text>
+        <text x="1107.2" y="580" font-size="15" fill="#8A96B0">one click, any time</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="619" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" role="img" aria-label="divider">
+  <style>
+    .sweep { animation: sweep 6s ease-in-out infinite; }
+    @keyframes sweep { 0% { transform: translateX(-300px); } 70%, 100% { transform: translateX(1580px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .sweep { display: none; } }
+  </style>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#FF7A1A" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#9B6BFF" stop-opacity=".9"/>
+      <stop offset=".8" stop-color="#19E3FF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#19E3FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect x="0" y="10" width="1280" height="4" rx="2" fill="url(#line)"/></mask>
+  </defs>
+  <rect x="0" y="11" width="1280" height="2" rx="1" fill="url(#line)"/>
+  <g mask="url(#m)"><g class="sweep"><rect x="0" y="9" width="260" height="6" fill="url(#shine)"/></g></g>
+  <polygon points="640,4 648,12 640,20 632,12" fill="#0B0E1A" stroke="#19E3FF" stroke-width="2"/>
+  <circle cx="612" cy="12" r="2.5" fill="#FF7A1A"/>
+  <circle cx="668" cy="12" r="2.5" fill="#19E3FF"/>
+</svg>
